@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "learning backend",
+  "license": "ISC",
+  "author": "Christin",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "dotenv": "^18.0.10",
+    "telegraf": "^4.16.3"
+  }
+}
